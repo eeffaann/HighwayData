@@ -46,8 +46,7 @@ chng;G78;;Baise;chngx.g78bai,chngz.g78
 chng;G78;;Qujing;chnyn.g78quj
 chng;G78;;Kunming;chnyn.g78
 chng;G80;;;chngd.g80,chngx.g80,chnyn.g80
-chng;G85;;NX;chnnx.g85
-chng;G85;;SN;chnsn.g85
+chng;G85;;Ningxia - Shaanxi;chnnx.g85,chngs.g85,chnsn.g85
 chng;G85;;;chncq.g85,chnsc.g85,chnyn.g85
 chng;G91;;;chnln.g91
 chng;G92;;;chnsh.g92,chnzj.g92
@@ -70,6 +69,7 @@ chng;G0512;;;chnsc.g0512
 chng;G0521;;;chnsc.g0521
 chng;G5901;;;chnnm.g5901
 chng;G0601;;;chnqh.g0601
+chng;G0611;;Zhangye - Biandukou;chngs.g0611
 chng;G0611;;Ebao - Tongren;chnqh.g0611
 chng;G0611;;Tongren South;chnqh.g0611ton
 chng;G0612;;Xihai - Xiaochaidan;chnqh.g0612
@@ -127,6 +127,7 @@ chng;G2003;;;chnsx.g2003
 chng;G2004;;;chnnx.g2004
 chng;G2011;;;chnsd.g2011
 chng;G2012;;;chnnx.g2012,chngs.g2012
+chng;G2201;;;chngs.g2201
 chng;G2211;;;chnsn.g2211
 chng;G2502;;;chntj.g2502
 chng;G2503;;;chnjs.g2503
@@ -219,7 +220,7 @@ chng;G9902;;;chnjl.g9902
 chng;G9903;;;chnzj.g9903
 chng;G9904;;;chnjs.g9904
 chng;G9909;;;chncq.g9909
-chng;G1816;;Jingtai;chngs.g1816
+chng;G1816;;Yingpanshui - Lanzhou;chngs.g1816
 chng;G1816;;Linxia;chngs.g1816lin
 chng;G0711;;;chnxj.g0711
 chng;G7611;;Chunjiang;chnsc.g7611
